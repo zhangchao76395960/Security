@@ -1,0 +1,23 @@
+package com.chaozhang.security.common.entity;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class RegisterRequest {
+
+    private String lastname;
+    private String firstname;
+    private String address;
+    private String phone;
+    private boolean enabled;
+    private String username;
+    private String password;
+    private String email;
+
+}

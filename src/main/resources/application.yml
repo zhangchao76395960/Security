@@ -1,0 +1,12 @@
+server:
+  port: 9088
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://211.101.244.186:5432/postgres?currentSchema=mblog
+    username: zhangchao
+    password: zhangchao
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
